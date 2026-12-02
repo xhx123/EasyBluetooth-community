@@ -2,6 +2,31 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "3.6.2",
+      "date": "2026-12-02",
+      "channel": "all",
+      "notes": [
+        "新增：Keychron、戴尔、重力星球、寸渊、WOB、FEKER 2.4G 插件。",
+        "新增：新增大量 Keychron、戴尔和重力星球设备，以及寸渊 SHADOW、WOB Rainy75 V2、FEKER G108 和 C75。为已有插件补充部分设备，涉及海盗船、狼蛛、八位堂、前行者、雷柏、VGN、迈从和罗技，以及 VXE V87 V2、高斯 HS98T Pro、雷蛇 Barracuda V2 X 和 Barracuda X（2022）。",
+        "新增特殊适配（官方驱动无法识别）：iKF-V11 Max 使用原装 2.4G 接收器时可显示电量，无需蓝牙配对。",
+        "新增：应用内新手引导，帮助查找插件、管理设备和更换主题。",
+        "修改：改善部分罗技、海盗船、前行者、八位堂和雷蛇设备的识别与电量显示。",
+        "修改：提升登录稳定性，减少在不同 Windows 会话间切换时意外退出登录的情况。",
+        "修改：调整设置页面样式。",
+        "修改：修复部分bug"
+      ],
+      "notesEn": [
+        "Added: new 2.4 GHz plugins for Keychron, Dell, GravaStar, DARKRIM, WOB, and FEKER.",
+        "Added: support for many Keychron, Dell, and GravaStar devices, plus the DARKRIM SHADOW, WOB Rainy75 V2, and FEKER G108 and C75. Expanded existing plugins to cover select Corsair, AULA, 8BitDo, EWEADN, Rapoo, VGN, MCHOSE, and Logitech devices, as well as the VXE V87 V2, GANSS HS98T Pro, and Razer Barracuda V2 X and Barracuda X (2022).",
+        "Added: special support for devices the official driver cannot recognize. The iKF-V11 Max can show its battery level while using the original 2.4 GHz receiver, with no Bluetooth pairing required.",
+        "Added: an in-app getting started guide for finding plugins, managing devices, and changing themes.",
+        "Changed: improved detection and battery display for select Logitech, Corsair, EWEADN, 8BitDo, and Razer devices.",
+        "Changed: improved sign-in reliability when switching between Windows sessions.",
+        "Changed: updated the appearance of the Settings page.",
+        "Changed: fixed several bugs."
+      ]
+    },
+    {
       "version": "3.6.1",
       "date": "2026-11-13",
       "channel": "all",
