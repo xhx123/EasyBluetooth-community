@@ -2,6 +2,19 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "3.6.3",
+      "date": "2026-12-03",
+      "channel": "all",
+      "notes": [
+        "修改：修复部分设备识别条件过紧导致无法识别的问题。",
+        "修改：调整托盘电量样式，满电FL改为100。"
+      ],
+      "notesEn": [
+        "Changed: fixed an issue where overly strict detection criteria prevented some devices from being recognized.",
+        "Changed: updated the tray battery display to show 100 at full charge in place of FL."
+      ]
+    },
+    {
       "version": "3.6.2",
       "date": "2026-12-02",
       "channel": "all",
