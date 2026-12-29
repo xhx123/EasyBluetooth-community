@@ -36,8 +36,8 @@ After submission:
 4. This process is repeated iteratively until the device battery level is successfully recognized.
 
 ## 7. 2.4G adaptation reward policy
-- Only vendor-specific 2.4G protocol adaptations that are successfully integrated and validated may qualify for a 2.4G Protocol Unlock reward package.
-- Direct Bluetooth capture submissions are diagnostics-only and do not qualify for the 2.4G Protocol Unlock reward package.
-- If the device only requires adding a new VID/PID under an already supported protocol, the contribution can still be accepted and listed on the contribution wall, but it is not eligible for the 2.4G Protocol Unlock reward package.
+- Only vendor-specific 2.4G protocol adaptations that are successfully integrated and validated may qualify for a reward that unlocks 2.4G features.
+- Direct Bluetooth capture submissions are diagnostics-only and do not qualify for this reward.
+- If the device only requires adding a new VID/PID under an already supported protocol, the contribution can still be accepted and listed on the contribution wall, but it is not eligible for this reward.
 - Final reward confirmation is based on maintainer review and reproducible validation results.
 - Only the first valid data submission for each 2.4G protocol is eligible for a reward. The submission time is determined by the timestamp when the developer’s email receives the message.

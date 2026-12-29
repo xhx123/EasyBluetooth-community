@@ -6,7 +6,7 @@ The complete, visual getting-started guide now lives on the EasyBluetooth websit
 
 It covers first-time device detection, 2.4G plugins, Refresh Devices vs. Refresh Battery, drag-to-reorder, device shortcuts, tray styles and priorities, desktop widgets, alerts, history, integrations, and troubleshooting.
 
-The guide also distinguishes the Official EXE entitlement model from Microsoft Store Pro and legacy Store VIP/2.4G purchases.
+[Compare Free and Pro](https://easybluetooth.net/download.html#plans) for the Microsoft Store edition or [check your earlier purchases](https://easybluetooth.net/docs/tutorial.html#entitlements).
 
 ## More help
 

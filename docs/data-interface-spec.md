@@ -4,7 +4,7 @@ Welcome - this guide explains how to use the Unified Standard Data API to expose
 ## 1. What this does
 The Unified Standard Data API provides device status from EasyBluetooth as JSON for use by third-party software or hardware (for example Rainmeter, Wallpaper Engine, Stream Deck).
 
-- Permission: free users can use it, but only the first visible device is exported; VIP exports all visible devices
+- The API is available on both Free and Pro.
 - Data source: in-memory application snapshot (no battery scan on every request)
 - Default binding: localhost (`127.0.0.1`)
 
@@ -59,8 +59,8 @@ Each device item includes:
 Visibility rule:
 - `devices` only includes devices visible in the main UI. User-hidden devices are excluded from API results.
 - The response order matches the current visible order in the main UI.
-- Free users only receive the first visible device; VIP receives all visible devices.
-- Without the 2.4G add-on pack, restricted devices still appear in the result, but battery-related fields are returned as `null`.
+- Free returns the first visible device. Pro returns all visible devices.
+- If a 2.4G group limit applies, the API still lists affected devices within the export range but returns `null` for their battery fields. Pro removes this limit.
 
 ### 4.1 Full device object (example)
 

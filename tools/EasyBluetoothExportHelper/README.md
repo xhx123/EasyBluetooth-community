@@ -13,7 +13,7 @@ Open-source companion tool for exporting EasyBluetooth device data to AIDA64 Sen
 
 - Windows
 - EasyBluetooth with Unified Standard Data API enabled
-- VIP active if your EasyBluetooth setup requires the API entitlement
+- Free exports the first visible device. With Pro, the helper can display up to 10 visible devices.
 - AIDA64 installed if you use SensorPanel output
 - RTSS installed if you use Overlay Editor data sources
 

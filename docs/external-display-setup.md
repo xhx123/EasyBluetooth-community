@@ -7,8 +7,8 @@ This guide explains how to show EasyBluetooth battery status outside the main ap
 - RTSS in-game OSD output is written directly by EasyBluetooth and does not require AIDA64.
 - RTSS Overlay Editor data sources and AIDA64 SensorPanel use the standalone EasyBluetoothExportHelper.
 - Xbox Game Bar uses the EasyBluetooth Game Bar widget while the main EasyBluetooth app provides the local read-only data source through the Unified Standard Data API switch.
-- Free users can display the first visible device. VIP users can display all visible devices.
-- Restricted 2.4G receiver groups still follow the 2.4G Protocol Unlock rules.
+- Free shows the first visible device. Pro supports all selected devices in RTSS and Xbox Game Bar and up to 10 devices through EasyBluetoothExportHelper.
+- Pro also removes the battery display limit for devices in the same supported 2.4G group.
 
 ## RTSS In-Game OSD
 
@@ -40,7 +40,7 @@ Slot rules:
 - `Str1..Str10`: display text.
 - `DW1..DW10`: primary numeric battery value.
 - Free users write only the first visible device.
-- VIP users can write up to the first 10 visible devices.
+- Pro users can write up to the first 10 visible devices.
 - Unknown or unsupported battery values write display text with `--` semantics and numeric value `0`.
 
 RTSS Overlay Editor sources:
