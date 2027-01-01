@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "3.6.5",
+      "date": "2027-01-01",
+      "channel": "all",
+      "notes": [
+        "修改：优化 ROG OMNI 接收器的设备识别与电量读取，改善多设备共用接收器时的识别稳定性。"
+      ],
+      "notesEn": [
+        "Changed: improved device detection and battery readings for ROG OMNI receivers, especially when multiple devices share a receiver."
+      ]
+    },
+    {
       "version": "3.6.4",
       "date": "2027-01-01",
       "channel": "all",
